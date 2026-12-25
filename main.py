@@ -5,7 +5,7 @@ import os
 from fastapi import FastAPI, Form,File,UploadFile,Response,status
 from fastapi.responses import FileResponse
 import datetime
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import textwrap
 import re 
 from docx.shared import Inches
